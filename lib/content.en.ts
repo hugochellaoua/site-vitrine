@@ -269,6 +269,7 @@ export const experts: ExpertsContent = {
   intro:
     "The support and expertise of experienced professionals who challenge our thinking on HR, business and technology issues.",
   logosLabel: "Our experts work at",
+  grant: { label: "Recipient of the", suffixe: "Grants" },
   items: [
     {
       name: "Brice Monnier",

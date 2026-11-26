@@ -305,6 +305,8 @@ export const experts: ExpertsContent = {
   intro:
     "Le soutien et l'expertise de profils expérimentés pour challenger notre réflexion sur les enjeux RH, business et technologiques.",
   logosLabel: "Nos experts exercent chez",
+  // Helpify est lauréat du programme de bourses d'ElevenLabs.
+  grant: { label: "Lauréat du programme", suffixe: "Grants" },
   items: [
     {
       name: "Brice Monnier",

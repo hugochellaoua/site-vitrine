@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Magnetic } from "@/components/ui/magnetic";
 import { dict, type Locale } from "@/lib/i18n";
 import { SecondaryCta } from "@/components/ui/secondary-cta";
-import { CompanyLogo } from "@/components/ui/company-logos";
+import { CompanyLogo, LogoElevenLabs } from "@/components/ui/company-logos";
 
 const STEP = 0.05;
 // Le titre s'affiche presque immédiatement. Il attendait auparavant la fin du
@@ -101,16 +101,30 @@ export function Hero({ locale }: { locale: Locale }) {
         <SecondaryCta locale={locale} />
       </div>
 
-      {/* Les entreprises où exercent nos experts, en rangée encadrée. */}
-      <div className="hero-rise mt-14 flex flex-col items-start gap-3" style={{ animationDelay: `${START + words.length * STEP + 0.55}s` }}>
-        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-faint">{experts.logosLabel}</p>
-        <div className="flex border border-hairline">
-          <span className="flex h-14 items-center border-r border-hairline px-5 sm:h-16 sm:px-8">
-            <CompanyLogo logo="loreal" className="!w-[92px] text-ink sm:!w-[118px]" />
-          </span>
-          <span className="flex h-14 items-center px-5 sm:h-16 sm:px-8">
-            <CompanyLogo logo="reflection" className="!w-[118px] text-ink sm:!w-[150px]" />
-          </span>
+      {/* Les entreprises où exercent nos experts, puis la bourse ElevenLabs,
+          chacune en rangée encadrée sous son intitulé. */}
+      <div
+        className="hero-rise mt-14 flex flex-wrap items-end gap-x-8 gap-y-6"
+        style={{ animationDelay: `${START + words.length * STEP + 0.55}s` }}
+      >
+        <div className="flex flex-col items-start gap-3">
+          <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-faint">{experts.logosLabel}</p>
+          <div className="flex border border-hairline">
+            <span className="flex h-14 items-center border-r border-hairline px-5 sm:h-16 sm:px-8">
+              <CompanyLogo logo="loreal" className="!w-[92px] text-ink sm:!w-[118px]" />
+            </span>
+            <span className="flex h-14 items-center px-5 sm:h-16 sm:px-8">
+              <CompanyLogo logo="reflection" className="!w-[118px] text-ink sm:!w-[150px]" />
+            </span>
+          </div>
+        </div>
+        <div className="flex flex-col items-start gap-3">
+          <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-faint">{experts.grant.label}</p>
+          <div className="flex h-14 items-center gap-3 border border-hairline px-5 sm:h-16 sm:px-8">
+            <LogoElevenLabs className="h-auto w-[104px] shrink-0 text-ink sm:w-[128px]" />
+            <span className="font-mono text-[12px] uppercase tracking-[0.08em] text-ink sm:text-[13px]">{experts.grant.suffixe}</span>
+            <span className="sr-only">ElevenLabs</span>
+          </div>
         </div>
       </div>
 

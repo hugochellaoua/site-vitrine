@@ -26,5 +26,7 @@ export type ExpertsContent = {
   intro: string;
   /** Au-dessus des logos des entreprises où exercent les experts. */
   logosLabel: string;
+  /** La bourse ElevenLabs Grants : intitulé au-dessus, mot après le logo. */
+  grant: { label: string; suffixe: string };
   items: Expert[];
 };
