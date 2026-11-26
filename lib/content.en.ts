@@ -39,10 +39,9 @@ export const nav = {
     { icone: "process" as const, label: "The process", desc: "How Helpify runs the interview", href: "/en#story" },
     { icone: "methode" as const, label: "Methodology", desc: "An assessment grounded in recruitment science", href: "/en/methodology" },
     { icone: "equipe" as const, label: "Team & partners", desc: "The expertise gathered around Helpify, and our partners", href: "/en/team" },
-    { icone: "ia" as const, label: "Why AI? · AI notice", desc: "What it changes, the questions we are asked, and your rights", href: "/en/why-ai" },
+    { icone: "ia" as const, label: "AI & security", desc: "Why AI, your data, the AI notice", href: "/en/why-ai" },
     { icone: "benefices" as const, label: "The benefits", desc: "What Helpify changes, in four figures", href: "/en/benefits" },
     { icone: "roi" as const, label: "Calculate my ROI", desc: "The time and budget you spend on screening", href: "/en#roi" },
-    { icone: "donnees" as const, label: "Your data", desc: "Human oversight, transparency, GDPR", href: "/en#donnees" },
     { icone: "faq" as const, label: "FAQ", desc: "The questions that keep coming up", href: "/en#faq" },
     { icone: "contact" as const, label: "Contact", desc: "A question? Let's talk about your hiring", href: links.contact },
   ],
@@ -985,7 +984,7 @@ export const equipe = {
 };
 
 export const pourquoiIA = {
-  eyebrow: "Resources",
+  eyebrow: "AI & security",
   title: "Why use AI in recruitment?",
   emphasis: "in recruitment?",
   intro: "What AI changes for your candidates and your recruiters, and the questions we are asked most often.",

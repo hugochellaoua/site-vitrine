@@ -5,13 +5,15 @@ import { Footer } from "@/components/footer";
 import { StickyCta } from "@/components/sticky-cta";
 import { Badge, SectionTitle } from "@/components/ui/section-title";
 import { Reveal } from "@/components/ui/reveal";
+import { Donnees } from "@/components/donnees";
 import { dict, type Locale } from "@/lib/i18n";
 
 /**
  * Pourquoi utiliser l'IA dans le recrutement : une page courte, lisible d'un
  * trait. Le constat d'abord (le candidat sans espace pour être écouté, le
  * recruteur sans temps pour l'écouter), puis ce que Helpify change des deux
- * côtés, puis les objections les plus fréquentes, et la source des chiffres.
+ * côtés, puis les objections les plus fréquentes, vos données et la notice IA :
+ * c'est la page « IA & sécurité » des Ressources.
  */
 export function PourquoiIAPage({ locale }: { locale: Locale }) {
   const { pourquoiIA: p } = dict(locale);
@@ -99,6 +101,11 @@ export function PourquoiIAPage({ locale }: { locale: Locale }) {
             </dl>
           </div>
         </section>
+
+        {/* Vos données : la même bande que sur l'accueil. */}
+        <div className="sombre bg-void">
+          <Donnees locale={locale} />
+        </div>
 
         {/* La notice IA : ce que l'IA fait des candidatures, et les droits de chacun. */}
         <section id="notice" className="scroll-mt-28 border-t border-hairline px-6 py-24 sm:px-10 lg:px-16">

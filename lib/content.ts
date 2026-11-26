@@ -52,10 +52,9 @@ export const nav = {
     { icone: "process" as const, label: "Le process", desc: "Comment Helpify mène l'entretien", href: "/#story" },
     { icone: "methode" as const, label: "Méthodologie", desc: "Une évaluation fondée sur les sciences du recrutement", href: "/methodologie" },
     { icone: "equipe" as const, label: "L'équipe & partenaires", desc: "Les expertises réunies autour de Helpify, et nos partenaires", href: "/equipe" },
-    { icone: "ia" as const, label: "Pourquoi l'IA ? · Notice IA", desc: "Ce qu'elle change, les questions qu'on nous pose, et vos droits", href: "/pourquoi-l-ia" },
+    { icone: "ia" as const, label: "IA & sécurité", desc: "Pourquoi l'IA, vos données, la notice IA", href: "/pourquoi-l-ia" },
     { icone: "benefices" as const, label: "Les bénéfices", desc: "Ce que Helpify change, en quatre chiffres", href: "/benefices" },
     { icone: "roi" as const, label: "Calculer mon ROI", desc: "Le temps et le budget que vous consacrez au tri", href: "/#roi" },
-    { icone: "donnees" as const, label: "Vos données", desc: "Supervision humaine, transparence, RGPD", href: "/#donnees" },
     { icone: "faq" as const, label: "Questions fréquentes", desc: "Les questions qui reviennent", href: "/#faq" },
     { icone: "contact" as const, label: "Contact", desc: "Une question ? Parlons de vos recrutements", href: links.contact },
   ],
@@ -1139,7 +1138,7 @@ export const equipe = {
  * FAQ, cas d'usage).
  */
 export const pourquoiIA = {
-  eyebrow: "Ressources",
+  eyebrow: "IA & sécurité",
   title: "Pourquoi utiliser l'IA dans le recrutement ?",
   emphasis: "dans le recrutement ?",
   intro: "Ce que l'IA change pour vos candidats et pour vos recruteurs, et les questions qu'on nous pose le plus souvent.",
