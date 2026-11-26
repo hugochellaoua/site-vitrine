@@ -51,13 +51,12 @@ export const nav = {
   resources: [
     { icone: "process" as const, label: "Le process", desc: "Comment Helpify mène l'entretien", href: "/#story" },
     { icone: "methode" as const, label: "Méthodologie", desc: "Une évaluation fondée sur les sciences du recrutement", href: "/methodologie" },
-    { icone: "equipe" as const, label: "L'équipe", desc: "Les expertises réunies autour de Helpify", href: "/equipe" },
-    { icone: "ia" as const, label: "Pourquoi l'IA ?", desc: "Ce qu'elle change, et les questions qu'on nous pose", href: "/pourquoi-l-ia" },
+    { icone: "equipe" as const, label: "L'équipe & partenaires", desc: "Les expertises réunies autour de Helpify, et nos partenaires", href: "/equipe" },
+    { icone: "ia" as const, label: "Pourquoi l'IA ? · Notice IA", desc: "Ce qu'elle change, les questions qu'on nous pose, et vos droits", href: "/pourquoi-l-ia" },
     { icone: "benefices" as const, label: "Les bénéfices", desc: "Ce que Helpify change, en quatre chiffres", href: "/benefices" },
     { icone: "roi" as const, label: "Calculer mon ROI", desc: "Le temps et le budget que vous consacrez au tri", href: "/#roi" },
     { icone: "donnees" as const, label: "Vos données", desc: "Supervision humaine, transparence, RGPD", href: "/#donnees" },
     { icone: "faq" as const, label: "Questions fréquentes", desc: "Les questions qui reviennent", href: "/#faq" },
-    { icone: "notice" as const, label: "Notice IA", desc: "Comment Helpify utilise l'IA, et vos droits", href: links.noticeIA },
     { icone: "contact" as const, label: "Contact", desc: "Une question ? Parlons de vos recrutements", href: links.contact },
   ],
   candidat: { label: "Espace candidat", href: "/candidats" },
@@ -1120,6 +1119,16 @@ export const equipe = {
       ],
     },
   ] as { titre: string; membres: { nom: string; initiales: string; photo?: string; role: string; logo?: "loreal" | "reflection"; points: string[]; experience?: string }[] }[],
+  partenaires: {
+    titre: "Nos partenaires",
+    items: [
+      {
+        nom: "ElevenLabs",
+        distinction: "Lauréat du programme ElevenLabs Grants",
+        texte: "ElevenLabs développe des technologies de voix par IA. Helpify a été retenu dans son programme de soutien aux startups, ElevenLabs Grants.",
+      },
+    ],
+  },
   cta: { titre: "Parlons de vos recrutements.", label: "Réservez une démo", href: links.booking },
 };
 
@@ -1203,6 +1212,12 @@ export const pourquoiIA = {
         a: "Non. Helpify n'est pas un ATS : il se branche sur le vôtre, et les résultats remontent là où vos équipes travaillent déjà.",
       },
     ],
+  },
+  // La notice IA, réunie avec cette page dans les Ressources.
+  notice: {
+    titre: "Notice IA",
+    texte: "Comment Helpify utilise l'IA pour traiter les candidatures, la place de la décision humaine, et les droits des candidats.",
+    lien: { label: "Lire la notice IA", href: links.noticeIA },
   },
   cta: { titre: "Voyez-le sur un de vos postes.", label: "Réservez une démo", href: links.booking },
 };

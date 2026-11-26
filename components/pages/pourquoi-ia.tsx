@@ -100,6 +100,23 @@ export function PourquoiIAPage({ locale }: { locale: Locale }) {
           </div>
         </section>
 
+        {/* La notice IA : ce que l'IA fait des candidatures, et les droits de chacun. */}
+        <section id="notice" className="scroll-mt-28 border-t border-hairline px-6 py-24 sm:px-10 lg:px-16">
+          <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
+            <h2 className="max-w-[14ch] font-display text-[clamp(28px,3.6vw,44px)] leading-[1.08] tracking-[-0.04em] text-ink">{p.notice.titre}</h2>
+            <div className="border-t border-hairline pt-7">
+              <p className="max-w-[62ch] text-[15.5px] leading-relaxed text-muted">{p.notice.texte}</p>
+              <Link
+                href={p.notice.lien.href}
+                className="group mt-6 inline-flex items-center gap-2 rounded-[4px] border border-hairline-strong bg-white px-4 py-2.5 text-[14px] font-medium text-ink transition-colors hover:border-ink/40"
+              >
+                {p.notice.lien.label}
+                <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1" />
+              </Link>
+            </div>
+          </div>
+        </section>
+
         <section className="sombre bg-void px-6 py-24 sm:px-10 lg:px-16">
           <div className="mx-auto flex max-w-6xl flex-col items-start gap-8 sm:flex-row sm:items-center sm:justify-between">
             <h2 className="font-display text-[clamp(28px,3.6vw,44px)] leading-[1.08] tracking-[-0.04em] text-ink">{p.cta.titre}</h2>

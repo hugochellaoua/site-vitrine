@@ -5,7 +5,7 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { StickyCta } from "@/components/sticky-cta";
 import { Badge, SectionTitle } from "@/components/ui/section-title";
-import { CompanyLogo } from "@/components/ui/company-logos";
+import { CompanyLogo, LogoElevenLabs } from "@/components/ui/company-logos";
 import { Reveal } from "@/components/ui/reveal";
 import { dict, type Locale } from "@/lib/i18n";
 
@@ -78,6 +78,30 @@ export function EquipePage({ locale }: { locale: Locale }) {
                 </div>
               );
             })}
+          </div>
+        </section>
+
+        {/* Les partenaires : pour l'instant ElevenLabs, dont Helpify est lauréat du programme de bourses. */}
+        <section id="partenaires" className="scroll-mt-28 border-t border-hairline px-6 py-24 sm:px-10 lg:px-16">
+          <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
+            <h2 className="max-w-[14ch] font-display text-[clamp(28px,3.6vw,44px)] leading-[1.08] tracking-[-0.04em] text-ink">{equipe.partenaires.titre}</h2>
+            <ul className="flex flex-col gap-4">
+              {equipe.partenaires.items.map((p) => (
+                <li key={p.nom} className="grid gap-6 rounded-[10px] border border-hairline bg-white p-7 sm:grid-cols-[180px_1fr] sm:items-center sm:p-9">
+                  <div className="flex items-center">
+                    <LogoElevenLabs className="h-auto w-[150px] text-ink" />
+                    <span className="sr-only">{p.nom}</span>
+                  </div>
+                  <div>
+                    <p className="inline-flex items-center gap-2 font-mono text-[11.5px] font-medium uppercase tracking-[0.08em] text-ink">
+                      <span className="h-1.5 w-1.5 bg-ink" />
+                      {p.distinction}
+                    </p>
+                    <p className="mt-3 max-w-[56ch] text-[15px] leading-relaxed text-muted">{p.texte}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
